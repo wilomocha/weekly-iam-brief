@@ -1,60 +1,60 @@
 {
   "items": [
     {
-      "title": "VMware vCenter Server Authentication Bypass Vulnerability",
-      "summary": "Critical flaw allows unauthorized access to vCenter systems.",
+      "title": "CISA Warns of Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "CISA adds three vulnerabilities to its Known Exploited Vulnerabilities catalog, urging immediate remediation.",
       "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Apply VMware's emergency patch immediately.",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/security/vmware-tells-users-to-patch-critical-security-flaws-now-vcenter-issues-could-let-hackers-grab-access-to-your-systems",
-      "date": "2026-11-20"
+      "action": "Patch immediately",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/kev",
+      "date": "2026-12-04"
     },
     {
-      "title": "CISA Urges Immediate Patching of Java4Shell Vulnerability",
-      "summary": "Java4Shell flaw enables unauthenticated code execution.",
-      "category": "vulnerability",
+      "title": "Microsoft Addresses Azure API Management Vulnerability Exploited in the Wild",
+      "summary": "Microsoft fixes a critical Azure API Management flaw allowing unauthorized administrative operations.",
+      "category": "vendor",
       "severity": "high",
       "actionable": true,
-      "action": "Apply Oracle's patch for CVE-2026-114938.",
-      "source": "BreachScout",
-      "url": "https://breachscout.com/briefing/2026-11-18",
-      "date": "2026-11-18"
+      "action": "Rotate credentials and investigate",
+      "source": "Microsoft",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+      "date": "2026-12-04"
     },
     {
-      "title": "Nvidia Brev Security Breach Exposes SSH Keys",
-      "summary": "Unauthorized access may have exposed customer VM SSH keys.",
+      "title": "Ping Identity Releases Patches for Critical PingIDM Vulnerabilities",
+      "summary": "Ping Identity issues fixes for two critical PingIDM flaws enabling privilege escalation.",
+      "category": "vendor",
+      "severity": "high",
+      "actionable": true,
+      "action": "Apply patches and update configurations",
+      "source": "Ping Identity",
+      "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "AI-Assisted Hacking Campaign Steals Over 50,000 Credentials",
+      "summary": "Attackers exploit React2Shell vulnerability to steal credentials from 19,000 servers in 10 days.",
       "category": "breach",
       "severity": "high",
       "actionable": true,
-      "action": "Rotate SSH keys and review access logs.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nvidia-brev-security-breach-may-have-exposed-ssh-keys-used-to-access-customer-vms-investigation-finds-unauthorized-activity-spanning-16-days-but-no-evidence-of-misuse",
-      "date": "2026-11-02"
+      "action": "Patch React Server Components and rotate credentials",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/an-ai-assisted-hacking-campaign-stole-over-50-000-logins-from-19-000-servers-in-10-days",
+      "date": "2026-12-01"
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA identifies new vulnerabilities under active exploitation.",
-      "category": "guidance",
-      "severity": "medium",
+      "title": "Experts Warn of 21-Year-Old Linux Kernel Vulnerability Bypassing Firewalls",
+      "summary": "Critical Linux kernel flaw allows remote attackers to bypass firewall rules and access restricted services.",
+      "category": "vulnerability",
+      "severity": "high",
       "actionable": true,
-      "action": "Review and apply patches for listed CVEs.",
-      "source": "Beyond IAM",
-      "url": "https://www.beyondiam.com/",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "CISA's CVE Program Shake-Up: Implications for Businesses",
-      "summary": "CISA aims to improve CVE data reliability and usability.",
-      "category": "guidance",
-      "severity": "low",
-      "actionable": false,
-      "action": "",
-      "source": "ITPro",
-      "url": "https://www.itpro.com/security/cisas-cve-program-shake-up-what-does-it-mean-for-businesses",
-      "date": "2026-11-19"
+      "action": "Apply patches or disable IPv6",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw",
+      "date": "2026-12-04"
     }
   ],
-  "generatedAt": "2026-11-30T19:59:14.498Z"
+  "generatedAt": "2026-12-07T20:33:11.744Z"
 }

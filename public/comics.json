@@ -2644,5 +2644,73 @@
         ]
       }
     ]
+  },
+  {
+    "title": "The Secure Printer Escapade",
+    "premise": "Unlocking the printer requires top-level security clearance.",
+    "panels": [
+      {
+        "cap": "Monday Morning, Printer Troubles",
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Printer's out of paper again.",
+            "emotion": "flat"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "You need admin access to open it.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Can't IT handle it?",
+            "emotion": "worried"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Need their clearance first.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Seriously? Just to load paper?",
+            "emotion": "shocked"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "And fill out a form.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": "The Epic Quest for Paper Continues",
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "We're stuck forever.",
+            "emotion": "flat"
+          }
+        ]
+      }
+    ]
   }
 ]
