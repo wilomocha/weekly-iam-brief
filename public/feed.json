@@ -1,60 +1,60 @@
 {
   "items": [
     {
-      "title": "CISA Warns of Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "summary": "CISA adds three vulnerabilities to its Known Exploited Vulnerabilities catalog, urging immediate remediation.",
+      "title": "Microsoft IIS Vulnerability CVE-2026-105519 Exploited",
+      "summary": "Critical IIS flaw allows remote code execution; patch immediately.",
       "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Patch immediately",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/kev",
-      "date": "2026-12-04"
+      "action": "Apply Microsoft's emergency patch.",
+      "source": "Tom's Guide",
+      "url": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
+      "date": "2026-12-12"
     },
     {
-      "title": "Microsoft Addresses Azure API Management Vulnerability Exploited in the Wild",
-      "summary": "Microsoft fixes a critical Azure API Management flaw allowing unauthorized administrative operations.",
-      "category": "vendor",
+      "title": "PingIDM Vulnerabilities CVE-2026-80325 and CVE-2026-80326",
+      "summary": "Exploited flaws in PingIDM allow privilege escalation; urgent patching required.",
+      "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Rotate credentials and investigate",
-      "source": "Microsoft",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-      "date": "2026-12-04"
+      "action": "Apply Ping Identity's patches.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "2026-12-05"
     },
     {
-      "title": "Ping Identity Releases Patches for Critical PingIDM Vulnerabilities",
-      "summary": "Ping Identity issues fixes for two critical PingIDM flaws enabling privilege escalation.",
-      "category": "vendor",
+      "title": "Microsoft .NET Framework CVE-2026-142748 Actively Exploited",
+      "summary": "Critical .NET flaw enables remote code execution; immediate patching advised.",
+      "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Apply patches and update configurations",
-      "source": "Ping Identity",
-      "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-      "date": "2026-12-04"
+      "action": "Install latest .NET updates.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/microsoft-warns-uk-organizations-of-critical-vulnerability-calls-for-immediate-action",
+      "date": "2026-12-10"
     },
     {
-      "title": "AI-Assisted Hacking Campaign Steals Over 50,000 Credentials",
-      "summary": "Attackers exploit React2Shell vulnerability to steal credentials from 19,000 servers in 10 days.",
+      "title": "Microsoft 365 Device-Code Phishing Campaign Targets Organizations",
+      "summary": "Phishing campaign registers rogue devices, granting persistent access.",
       "category": "breach",
-      "severity": "high",
+      "severity": "medium",
       "actionable": true,
-      "action": "Patch React Server Components and rotate credentials",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/security/an-ai-assisted-hacking-campaign-stole-over-50-000-logins-from-19-000-servers-in-10-days",
-      "date": "2026-12-01"
+      "action": "Audit device registrations and sign-in logs.",
+      "source": "ITPro",
+      "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
+      "date": "2026-12-08"
     },
     {
-      "title": "Experts Warn of 21-Year-Old Linux Kernel Vulnerability Bypassing Firewalls",
-      "summary": "Critical Linux kernel flaw allows remote attackers to bypass firewall rules and access restricted services.",
-      "category": "vulnerability",
-      "severity": "high",
+      "title": "CISA Updates Guidance on Active Directory Compromises",
+      "summary": "Enhanced methods for detecting and mitigating Active Directory attacks.",
+      "category": "guidance",
+      "severity": "medium",
       "actionable": true,
-      "action": "Apply patches or disable IPv6",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw",
-      "date": "2026-12-04"
+      "action": "Review and implement updated CISA guidance.",
+      "source": "CISA",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42acb6e",
+      "date": "2026-09-15"
     }
   ],
-  "generatedAt": "2026-12-07T20:33:11.744Z"
+  "generatedAt": "2026-12-15T03:16:19.113Z"
 }
