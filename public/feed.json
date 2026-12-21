@@ -1,60 +1,60 @@
 {
   "items": [
     {
-      "title": "Microsoft IIS Vulnerability CVE-2026-105519 Exploited",
-      "summary": "Critical IIS flaw allows remote code execution; patch immediately.",
+      "title": "PingIDM vulnerabilities CVE-2026-80325 and CVE-2026-80326 actively exploited",
+      "summary": "Authenticated users can execute scripts or bypass access controls in PingIDM.",
       "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Apply Microsoft's emergency patch.",
-      "source": "Tom's Guide",
-      "url": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
-      "date": "2026-12-12"
+      "action": "Upgrade and apply config changes",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-04"
     },
     {
-      "title": "PingIDM Vulnerabilities CVE-2026-80325 and CVE-2026-80326",
-      "summary": "Exploited flaws in PingIDM allow privilege escalation; urgent patching required.",
+      "title": "Microsoft IIS vulnerability exploited to target U.S. government agencies",
+      "summary": "Hackers exploited a Microsoft IIS flaw to access over 80 government servers.",
+      "category": "breach",
+      "severity": "high",
+      "actionable": true,
+      "action": "Apply Microsoft's security update",
+      "source": "AP News",
+      "url": "https://apnews.com/article/328dbee8ec8a46c53768edc0348f1936",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "CISA adds PingAM vulnerability CVE-2026-133146 to Known Exploited Vulnerabilities catalog",
+      "summary": "PingAM flaw allows privilege escalation through self-service registration.",
       "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Apply Ping Identity's patches.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "date": "2026-12-05"
+      "action": "Apply mitigations per vendor instructions",
+      "source": "CISA",
+      "url": "https://agi.security/watch?from=2026-12-04&vendor=Ping+Identity&vendor_exact=1",
+      "date": "2026-12-17"
     },
     {
-      "title": "Microsoft .NET Framework CVE-2026-142748 Actively Exploited",
-      "summary": "Critical .NET flaw enables remote code execution; immediate patching advised.",
+      "title": "Okta On-Prem MFA Agent vulnerability CVE-2026-141559 allows code execution",
+      "summary": "Flaw in Okta's MFA agent allows HTTP responses to run as code.",
       "category": "vulnerability",
-      "severity": "high",
+      "severity": "medium",
       "actionable": true,
-      "action": "Install latest .NET updates.",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-warns-uk-organizations-of-critical-vulnerability-calls-for-immediate-action",
-      "date": "2026-12-10"
+      "action": "Upgrade to version 1.8.10 or later",
+      "source": "Okta Security Advisories",
+      "url": "https://identitydaily.com/issues/2026-12-09",
+      "date": "2026-12-09"
     },
     {
-      "title": "Microsoft 365 Device-Code Phishing Campaign Targets Organizations",
-      "summary": "Phishing campaign registers rogue devices, granting persistent access.",
+      "title": "Amazon denies breach after hackers claim theft of 102 million records",
+      "summary": "Hackers claim to have stolen 102 million Amazon records; Amazon finds no evidence.",
       "category": "breach",
       "severity": "medium",
-      "actionable": true,
-      "action": "Audit device registrations and sign-in logs.",
-      "source": "ITPro",
-      "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "CISA Updates Guidance on Active Directory Compromises",
-      "summary": "Enhanced methods for detecting and mitigating Active Directory attacks.",
-      "category": "guidance",
-      "severity": "medium",
-      "actionable": true,
-      "action": "Review and implement updated CISA guidance.",
-      "source": "CISA",
-      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42acb6e",
-      "date": "2026-09-15"
+      "actionable": false,
+      "action": "",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
+      "date": "2026-12-19"
     }
   ],
-  "generatedAt": "2026-12-15T03:16:19.113Z"
+  "generatedAt": "2026-12-21T16:40:58.957Z"
 }

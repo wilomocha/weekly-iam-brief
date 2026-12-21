@@ -2786,5 +2786,79 @@
         ]
       }
     ]
+  },
+  {
+    "title": "The Invisible JIRA",
+    "premise": "JIRA ticket is required but cannot be found.",
+    "panels": [
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Did you open that JIRA ticket?",
+            "emotion": "flat"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "I tried, but it's invisible.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Like, it doesn't exist?",
+            "emotion": "worried"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Exactly, it requires itself to open.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "A paradox ticket?",
+            "emotion": "shocked"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Yep, infinite approval loop.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "C",
+            "side": "right",
+            "text": "I call it Schrödinger’s JIRA.",
+            "emotion": "flat"
+          },
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Approves itself by not existing.",
+            "emotion": "flat"
+          }
+        ]
+      }
+    ]
   }
 ]
