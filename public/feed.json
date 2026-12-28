@@ -1,60 +1,60 @@
 {
   "items": [
     {
-      "title": "PingIDM vulnerabilities CVE-2026-80325 and CVE-2026-80326 actively exploited",
-      "summary": "Authenticated users can execute scripts or bypass access controls in PingIDM.",
+      "title": "PingAM Privilege Escalation Vulnerability",
+      "summary": "Improper validation in PingAM allows privilege escalation.",
       "category": "vulnerability",
       "severity": "high",
       "actionable": true,
-      "action": "Upgrade and apply config changes",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Microsoft IIS vulnerability exploited to target U.S. government agencies",
-      "summary": "Hackers exploited a Microsoft IIS flaw to access over 80 government servers.",
-      "category": "breach",
-      "severity": "high",
-      "actionable": true,
-      "action": "Apply Microsoft's security update",
-      "source": "AP News",
-      "url": "https://apnews.com/article/328dbee8ec8a46c53768edc0348f1936",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "CISA adds PingAM vulnerability CVE-2026-133146 to Known Exploited Vulnerabilities catalog",
-      "summary": "PingAM flaw allows privilege escalation through self-service registration.",
-      "category": "vulnerability",
-      "severity": "high",
-      "actionable": true,
-      "action": "Apply mitigations per vendor instructions",
-      "source": "CISA",
-      "url": "https://agi.security/watch?from=2026-12-04&vendor=Ping+Identity&vendor_exact=1",
+      "action": "Apply vendor patch.",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
       "date": "2026-12-17"
     },
     {
-      "title": "Okta On-Prem MFA Agent vulnerability CVE-2026-141559 allows code execution",
-      "summary": "Flaw in Okta's MFA agent allows HTTP responses to run as code.",
+      "title": "IBM Security Verify Access Token Forgery",
+      "summary": "Improper authentication in IBM Verify Access allows token forgery.",
+      "category": "vulnerability",
+      "severity": "high",
+      "actionable": true,
+      "action": "Apply vendor patch.",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19495",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "ZITADEL External Identity Forgery",
+      "summary": "ZITADEL Login V1 accepts forged external identity data.",
+      "category": "vulnerability",
+      "severity": "high",
+      "actionable": true,
+      "action": "Update to version 3.4.14 or 4.16.2.",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Active Exploitation of Microsoft .NET Framework Vulnerability",
+      "summary": "Critical code injection vulnerability in Microsoft .NET Framework.",
+      "category": "guidance",
+      "severity": "high",
+      "actionable": true,
+      "action": "Apply Microsoft security updates.",
+      "source": "NCSC",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/Active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Keycloak Minimum ACR Value Bypass",
+      "summary": "Keycloak fails to enforce Minimum ACR Value setting.",
       "category": "vulnerability",
       "severity": "medium",
       "actionable": true,
-      "action": "Upgrade to version 1.8.10 or later",
-      "source": "Okta Security Advisories",
-      "url": "https://identitydaily.com/issues/2026-12-09",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Amazon denies breach after hackers claim theft of 102 million records",
-      "summary": "Hackers claim to have stolen 102 million Amazon records; Amazon finds no evidence.",
-      "category": "breach",
-      "severity": "medium",
-      "actionable": false,
-      "action": "",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
-      "date": "2026-12-19"
+      "action": "Apply vendor patch.",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148848",
+      "date": "2026-12-10"
     }
   ],
-  "generatedAt": "2026-12-21T16:40:58.957Z"
+  "generatedAt": "2026-12-28T17:31:43.262Z"
 }

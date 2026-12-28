@@ -2860,5 +2860,79 @@
         ]
       }
     ]
+  },
+  {
+    "title": "The Credential Conundrum",
+    "premise": "A single sign-on error demands a separate login.",
+    "panels": [
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "SSO is down, can't access anything.",
+            "emotion": "flat"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Use the fallback login.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Fallback login asks for SSO approval.",
+            "emotion": "worried"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Try contacting support.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Support needs verified SSO login.",
+            "emotion": "angry"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "So we're locked out.",
+            "emotion": "flat"
+          }
+        ]
+      },
+      {
+        "cap": null,
+        "beats": [
+          {
+            "speaker": "A",
+            "side": "left",
+            "text": "Ironically secured by our own security.",
+            "emotion": "flat"
+          },
+          {
+            "speaker": "B",
+            "side": "right",
+            "text": "Perfectly locked from all sides.",
+            "emotion": "happy"
+          }
+        ]
+      }
+    ]
   }
 ]
